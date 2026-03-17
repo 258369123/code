@@ -1,0 +1,10 @@
+************************************COUNTER = 0
+The objective value = 1
+x4_4_1_3=1.0
+
+Integral Distinguisher Found!
+
+Those are the coordinates set to zero: 
+x4_4_1_3
+
+Time used = 0.112999916077

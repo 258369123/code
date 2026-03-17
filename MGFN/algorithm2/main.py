@@ -1,0 +1,15 @@
+# -*- coding: utf-8 -*-
+from sbox import Sbox
+
+if __name__ == "__main__":
+
+	# PRESENT Sbox
+	cipher = "MGFN"
+	#使用MGFN的Sbox
+	sbox = [0x7, 0xE, 0xF, 0x0, 0xD, 0xB, 0x8, 0x1,0x9,0x3, 0x4, 0xC, 0x2, 0x5, 0xA, 0x6]
+
+	present = Sbox(sbox)
+
+	filename = cipher + "_DivisionTrails.txt"
+
+	present.PrintfDivisionTrails(filename)
